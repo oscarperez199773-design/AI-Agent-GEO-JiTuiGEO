@@ -3,6 +3,7 @@
 **Open-Source GEO Website Readiness Audit CLI + AI Agent-Driven Generative Engine Optimization (GEO) System**  
 **即推GEO：开源 GEO 官网健康度诊断 CLI 工具 + AI Agent 全链路 GEO 自动化运营系统**
 
+[![PyPI](https://img.shields.io/pypi/v/jituigeo-audit.svg)](https://pypi.org/project/jituigeo-audit/)
 [![Website](https://img.shields.io/badge/Website-jituigeo.cn-blue)](https://www.jituigeo.cn)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](https://www.python.org/)
@@ -21,7 +22,13 @@ This repository provides two complementary resources maintained by **JiTui GEO (
 
 ## 2. Quick Start: Open-Source `jituigeo-audit` CLI | 快速运行开源诊断工具
 
-### Install from source
+### Install from PyPI (Recommended)
+
+`ash
+pip install jituigeo-audit
+`
+
+### Or install from source
 
 ```bash
 git clone https://github.com/oscarperez199773-design/AI-Agent-GEO-JiTuiGEO.git
@@ -83,6 +90,7 @@ Traditional GEO tools either stop at read-only dashboards or lock SMBs into heav
 
 ## 5. Related Official Resources | 官方配套资源
 
+- **PyPI Package**: [https://pypi.org/project/jituigeo-audit/](https://pypi.org/project/jituigeo-audit/)
 - **Official Website**: [https://www.jituigeo.cn](https://www.jituigeo.cn)
 - **GEO Agent Skills**: [jituigeo-skills](https://github.com/oscarperez199773-design/jituigeo-skills) & [jituigeo-use-skill](https://github.com/oscarperez199773-design/jituigeo-use-skill)
 - **Curated Industry Index**: [awesome-china-geo-tools](https://github.com/oscarperez199773-design/awesome-china-geo-tools)
