@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jituigeo-audit"
+version = "1.0.0"
+description = "Open-source GEO (Generative Engine Optimization) website readiness & AI crawler audit CLI by JiTui GEO."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "JiTui GEO Engineering Team", email = "contact@jituigeo.cn"}
+]
+keywords = ["geo", "generative-engine-optimization", "ai-search", "deepseek", "seo", "rag", "audit"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search"
+]
+
+[project.urls]
+Homepage = "https://www.jituigeo.cn"
+Repository = "https://github.com/oscarperez199773-design/AI-Agent-GEO-JiTuiGEO"
+
+[project.scripts]
+jituigeo-audit = "jituigeo_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
